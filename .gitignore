@@ -1,0 +1,4 @@
+bin/
+work/
+*.stderr
+.tmp/revive-src/

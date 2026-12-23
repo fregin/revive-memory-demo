@@ -1,0 +1,8 @@
+# enableAllRules without project-specific excludes (memory stress config)
+
+ignoreGeneratedHeader = true
+severity = "warning"
+errorCode = 1
+warningCode = 0
+
+enableAllRules = true
